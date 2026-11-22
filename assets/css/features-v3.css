@@ -106,7 +106,7 @@ em { color: transparent; background: linear-gradient(105deg, var(--violet), var(
 .crop-cutout-hiking { --crop-ratio: 534/1060; --image-scale: 271.161049%; --image-left: -85.767790%; --image-top: -.188679%; }
 .crop-169-dog { --crop-ratio: 1057/474; --image-scale: 102.743614%; --image-left: -1.419111%; --image-top: -98.523207%; }
 .crop-pip-landscape { --crop-ratio: 1375/606; --image-scale: 105.309091%; --image-left: -2.618182%; --image-top: -40.264026%; }
-.crop-projects { --crop-ratio: 695/1394; --image-scale: 156.258993%; --image-left: -28.201439%; --image-top: -2.941176%; }
+.crop-build5-screen { --crop-ratio: 9 / 16; --image-scale: 100%; --image-left: 0%; --image-top: 0%; }
 .crop-export-history { --crop-ratio: 718/1421; --image-scale: 151.253482%; --image-left: -25.626741%; --image-top: -1.196341%; }
 
 /* Hero */
